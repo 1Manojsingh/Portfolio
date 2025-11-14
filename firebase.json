@@ -1,0 +1,52 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "ecommerce-app-f5a90",
+          "appId": "1:120038486128:android:a60924e90ba9f4ff38c4b5",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "ecommerce-app-f5a90",
+          "appId": "1:120038486128:ios:79676dfa893542c338c4b5",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "ecommerce-app-f5a90",
+          "appId": "1:120038486128:ios:79676dfa893542c338c4b5",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "ecommerce-app-f5a90",
+          "configurations": {
+            "macos": "1:120038486128:ios:79676dfa893542c338c4b5"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "site": "manoj-portfolio-1",
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

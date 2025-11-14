@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "120038486128",
+    "project_id": "ecommerce-app-f5a90",
+    "storage_bucket": "ecommerce-app-f5a90.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:120038486128:android:596f9ac151ab8d0838c4b5",
+        "android_client_info": {
+          "package_name": "com.demo.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "120038486128-p1qrsedere0atcq3p3qf2kn5fsb99su9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuoFLqjZjxzgjOvpoYEPPgKa_0Y9kE1eM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "120038486128-b2ug8s2grdb3o5finb6pnmejifo0rhfp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "120038486128-po7q0s2thgd3fup4i79ejn8g138jcivm.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.shoppingProject"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:120038486128:android:a60924e90ba9f4ff38c4b5",
+        "android_client_info": {
+          "package_name": "com.example.portfolio"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "120038486128-p1qrsedere0atcq3p3qf2kn5fsb99su9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuoFLqjZjxzgjOvpoYEPPgKa_0Y9kE1eM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "120038486128-b2ug8s2grdb3o5finb6pnmejifo0rhfp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "120038486128-po7q0s2thgd3fup4i79ejn8g138jcivm.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.shoppingProject"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
